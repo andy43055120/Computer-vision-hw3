@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+pandas
+Pillow
+tifffile
+imagecodecs
+pycocotools
+tqdm
+openpyxl
+matplotlib
+scikit-learn
